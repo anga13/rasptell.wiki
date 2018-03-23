@@ -1,4 +1,4 @@
-Welcome to the rasptell wiki!
+# Välkommen till rasptell-wikin!
 * [Planering](https://github.com/antonott/rasptell/wiki/Planering)
 * [Vision](https://github.com/antonott/rasptell/wiki/Vision)
 * [Krav](https://github.com/antonott/rasptell/wiki/Krav)
