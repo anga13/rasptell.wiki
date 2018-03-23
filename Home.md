@@ -4,3 +4,4 @@ Welcome to the rasptell wiki!
 * [Krav](https://github.com/antonott/rasptell/wiki/Krav)
 * [Arkitektur](https://github.com/antonott/rasptell/wiki/Arkitektur)
 * [Test](https://github.com/antonott/rasptell/wiki/Test)
+* [Resurser](https://github.com/antonott/rasptell/wiki/Resurser)
