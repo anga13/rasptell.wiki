@@ -1,7 +1,8 @@
 # Test
-Iteration 2 --Test plan is only designed to counter Critical, High, and medium serverity bugs.
-Severity       Impact
 
+## Iteration 2 
+
+### --Test to perform only designed to tackle bugs with Critical, High, and Medium serverity.
 
 1 (Critical)	
 
@@ -28,3 +29,18 @@ Severity       Impact
 5(Cosmetic)
 
 *There is an insufficient or unclear error message that has no impact on product use.
+
+
+### Test to perform on newly developed code.
+
+*Run your program a loot.
+
+*Run it with differnt types of input.
+
+*System prints to consol everywhere. No bugs shall go unseen! 
+
+*Document on whiteboard and speak with Felix if questions arise.
+
+*Before a code segment can be pushed it has to pass the criteria above and have Felixs approval. 
+
+
