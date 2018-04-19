@@ -1,27 +1,30 @@
 # Test
-
+Iteration 2 --Test plan is only designed to counter Critical, High, and medium serverity bugs.
 Severity       Impact
 
 
 1 (Critical)	
-                *	This bug is critical enough to crash the system, cause file corruption, or cause potential data 
-                        loss
-                *	It causes an abnormal return to the operating system (crash or a system failure message appears).
 
-                *	It causes the application to hang and requires re-booting the system.
+*This bug is critical enough to crash the system, cause file corruption, or cause potential data loss
+*It causes an abnormal return to the operating system (crash or a system failure message appears).
+*It causes the application to hang and requires re-booting the system.
 
-2 (High)	*	It causes a lack of vital program functionality with workaround.
+2 (High)
+	
+*It causes a lack of vital program functionality with workaround.
 
+3 (Medium)
+	
+*This Bug will degrade the quality of the System.  However there is an intelligent workaround for  
+ achieving the desired functionality - for example through another screen.
 
-3 (Medium)	*	This Bug will degrade the quality of the System.  However there is an intelligent workaround for  
-                        achieving the desired functionality - for example through another screen.
+*This bug prevents other areas of the product from being tested. However other areas can be 
+ independently tested.
 
-                *	This bug prevents other areas of the product from being tested. However other areas can be 
-                        independently tested.
+4 (Low)	   
 
-
-4 (Low)	        *	There is an insufficient or unclear error message, which has minimum impact on product use.
-
+*There is an insufficient or unclear error message, which has minimum impact on product use.
 
 5(Cosmetic)
-	        *	There is an insufficient or unclear error message that has no impact on product use.
+
+*There is an insufficient or unclear error message that has no impact on product use.
