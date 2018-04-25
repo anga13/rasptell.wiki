@@ -6,3 +6,4 @@
 * [För att konfigurera enheten](http://andreasahrens.se/telldus-core-tellstick-not-found-solved/)
 * [PHP Standards Recommendations](https://www.php-fig.org/psr/)
 * [Laravel Framework](https://laravel.com/docs/5.6)
+* [Laravel From Scratch](https://www.youtube.com/watch?v=EU7PRmCpx-0)
