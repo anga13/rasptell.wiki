@@ -49,7 +49,7 @@ https://azure.microsoft.com/sv-se/services/devtest-lab/
 
 ### Test to perform on newly developed code. 
 
-*Run your program a loot.
+*Run your program a lot.
 
 *Run it with differnt types of input.
 
