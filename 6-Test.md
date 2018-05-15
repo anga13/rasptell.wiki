@@ -13,6 +13,10 @@ https://laravel.com/docs/5.6/dusk
 Laravel Database test
 https://laravel.com/docs/5.6/database-testing
 
+Microsoft Azure testlabs
+https://azure.microsoft.com/sv-se/services/devtest-lab/
+
+
 
 ### --Test to perform only designed to tackle bugs with Critical, High, and Medium serverity.
 
@@ -43,7 +47,7 @@ https://laravel.com/docs/5.6/database-testing
 *There is an insufficient or unclear error message that has no impact on product use.
 
 
-### Test to perform on newly developed code. //Manual Unit tests
+### Test to perform on newly developed code. 
 
 *Run your program a loot.
 
