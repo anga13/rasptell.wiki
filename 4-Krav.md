@@ -5,7 +5,7 @@ Allt eftersom tiden går så vill fler och fler ha ett smartare hem. Då är Ras
 ## Produkten/Tjänsten
 Vår produkt består av både mjukvara och hårdvara. Vi erbjuder ett paket som innehåller allt som behövs för att använda vår produkt. Möjligheterna med vår produkt är enorma. Använder din apparat som du vill kunna fjärrstyra ett eluttag? Då är chansen stor att vår produkt är den rätta lösningen för dig!  
 ## Organisation
-Projektgrupp 11 har varit ledande i industrin i flera år, men har inte förrän senare år kommit fram med en lösning, men med den tiden har vi fått till den ultimata lösningen för konsumenterna. 
+Projektgrupp 11 har varit ledande i industrin i flera år, men har inte förrän senare år kommit fram med en lösning, men med den tiden har vi fått till den ultimata lösningen som konsumenterna suktat efter. 
 ## Funktionella krav
 1.	Produkten skall kunna fjärrstyra tillhörande eluttag.
 2.	Produkten skall ha inloggningssystem.
