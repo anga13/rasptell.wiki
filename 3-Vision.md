@@ -1,1 +1,2 @@
 # Vision
+Projektgrupp 11's vision med detta projekt är att slå igenom på den evigt växande smarta hemmet-marknaden. Vi tror starkt på att vår produkt kommer revolutionera marknaden med dess låga pris och med oändliga konfigurationsmöjligheter. 
