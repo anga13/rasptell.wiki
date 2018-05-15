@@ -1,7 +1,7 @@
 # Krav
 
 ## Bakgrund
-Allt eftersom tiden går så vill fler och fler ha ett smartare hem. Då är Rasptell den rätta lösningen. 
+Allt eftersom tiden går så vill fler och fler ha ett smartare hem. Där kommer Rasptell in. En av de billigaste lösningarna på marknaden med enormt stora möjligheter.
 ## Produkten/Tjänsten
 Vår produkt består av både mjukvara och hårdvara. Vi erbjuder ett paket som innehåller allt som behövs för att använda vår produkt. Möjligheterna med vår produkt är enorma. Använder din apparat som du vill kunna fjärrstyra ett eluttag? Då är chansen stor att vår produkt är den rätta lösningen för dig!  
 ## Organisation
