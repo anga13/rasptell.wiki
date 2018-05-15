@@ -1,10 +1,10 @@
 # Arkitektur
 Den konceptuella arkitekturen över hela systemet.
 
-Utvecklingsmodell
+
 ![Konceptuella Arkitektur](https://i.imgur.com/3eWst6Z.png)
 
-
+Utvecklingsmodell
 ![Arkitektur](https://i.imgur.com/VAVTJTl.png)
 
 
