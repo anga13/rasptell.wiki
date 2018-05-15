@@ -1,6 +1,18 @@
 # Test
 
-## Iteration 2 
+### Relevant Links
+Laravel getting started test
+https://laravel.com/docs/5.6/testing
+
+Laravel http test
+https://laravel.com/docs/5.6/http-tests
+
+Laravel Browser test
+https://laravel.com/docs/5.6/dusk
+
+Laravel Database test
+https://laravel.com/docs/5.6/database-testing
+
 
 ### --Test to perform only designed to tackle bugs with Critical, High, and Medium serverity.
 
@@ -31,7 +43,7 @@
 *There is an insufficient or unclear error message that has no impact on product use.
 
 
-### Test to perform on newly developed code.
+### Test to perform on newly developed code. //Manual Unit tests
 
 *Run your program a loot.
 
