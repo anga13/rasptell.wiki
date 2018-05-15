@@ -18,7 +18,7 @@ https://azure.microsoft.com/sv-se/services/devtest-lab/
 
 
 
-### --Test to perform only designed to tackle bugs with Critical, High, and Medium serverity.
+### Bug severity levels, test in decending order
 
 1 (Critical)	
 
@@ -55,8 +55,8 @@ https://azure.microsoft.com/sv-se/services/devtest-lab/
 
 *System prints to consol everywhere. No bugs shall go unseen! 
 
-*Document on whiteboard and speak with Felix if questions arise.
+*Document on whiteboard and speak with testmanager if questions arise.
 
-*Before a code segment can be pushed it has to pass the criteria above and have Felixs approval. 
+*Before a code segment can be pushed it has to pass the criteria above and have testmanagers approval. 
 
 
