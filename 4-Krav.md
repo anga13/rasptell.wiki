@@ -13,7 +13,7 @@ Projektgrupp 11 har varit ledande i industrin i flera år, men har inte förrän
 4.	Vore trevligt om produkten hade en dimmer-funktion.
 5.	Vore trevligt om man kunde lägga in nya enheter via hemsidan.
 6.	Vore trevligt om det fanns olika rättigheter till konton.
-7.	Försöka få till felmeddelanden mellan Rasp och Azure.
+7.	Försöka få till felmeddelanden mellan Raspberry Pi:n och Azure.
 8.	Hemsidan ska vara publik.
 
 ## Icke-funktionella krav
