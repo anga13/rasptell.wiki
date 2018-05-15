@@ -51,7 +51,7 @@ https://azure.microsoft.com/sv-se/services/devtest-lab/
 
 *Run your program a lot.
 
-*Run it with differnt types of input.
+*Run it with different types of input.
 
 *System prints to consol everywhere. No bugs shall go unseen! 
 
