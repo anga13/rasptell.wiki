@@ -42,7 +42,7 @@ https://azure.microsoft.com/sv-se/services/devtest-lab/
 
 *There is an insufficient or unclear error message, which has minimum impact on product use.
 
-5(Cosmetic)
+5 (Cosmetic)
 
 *There is an insufficient or unclear error message that has no impact on product use.
 
