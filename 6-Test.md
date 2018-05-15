@@ -53,10 +53,10 @@ https://azure.microsoft.com/sv-se/services/devtest-lab/
 
 *Run it with different types of input.
 
-*System prints to consol everywhere. No bugs shall go unseen! 
+*System prints to console everywhere. No bugs shall go unseen! 
 
 *Document on whiteboard and speak with testmanager if questions arise.
 
-*Before a code segment can be pushed it has to pass the criteria above and have testmanagers approval. 
+*Before a code segment can be pushed it has to pass the criteria above and have testmanager's approval. 
 
 
