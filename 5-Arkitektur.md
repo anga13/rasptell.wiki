@@ -1,10 +1,18 @@
 # Arkitektur
 Den konceptuella arkitekturen över hela systemet.
 
-![Konceptuella Arkitektur](https://i.imgur.com/jnZLvZ3.png)
+Utvecklingsmodell
+![Konceptuella Arkitektur](https://i.imgur.com/3eWst6Z.png)
+
+
+![Arkitektur](https://i.imgur.com/VAVTJTl.png)
+
+
+ Fysisk modell
+
+![Arkitektur](https://i.imgur.com/D6W53wp.png)
 Den konceptuella arkitekturen över databasen.
 
-![Arkitektur](https://i.imgur.com/ITzFSWg.jpg)
+![Arkitektur](https://i.imgur.com/FDxsRsX.png)
 Relationsdatabasmodellen
-
-![Arkitektur](https://i.imgur.com/EGD4Wqm.jpg)
+![Arkitektur](https://i.imgur.com/miNDQXH.png)
