@@ -1,7 +1,7 @@
 # Test
 
 ### Relevant Links
-Laravel getting started test
+Laravel getting started unit test
 https://laravel.com/docs/5.6/testing
 
 Laravel http test
